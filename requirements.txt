@@ -1,6 +1,6 @@
 pdfplumber
 langchain
-langchain_openai
 langchain_community
+langchain-google-genai
 yfinance==0.2.54
 faiss-cpu
